@@ -1,0 +1,42 @@
+canonical_identifier: bkk:krp/KR6i0333/v1
+canonical_location: https://kanripo.org/bkk/KR6i0333/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 入楞伽心玄義
+  identifiers:
+    alt_id:
+    - T39n1790
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T39/T39n1790.xml
+    old_id: T39n1790
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0333_000.yaml, hash: 'sha256:062cf4d21894fe444b1f588d2415544b1ab5eccb23311e6fd96c37ff1699083d'}
+  - {seq: 1, filename: KR6i0333_001.yaml, hash: 'sha256:bac3928872f15b7a1b986f78d164ec95e576c90d406ed752c93c80a2327f2b8c'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6i0333_001.markers.yaml, hash: 'sha256:5b39a3114fd3df56edd7eaf319a8901f3a5b5140500faa806b26438161d91d30'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0333_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 11350
+  label: 入楞伽心玄義一卷
+  type: juan
+  level: 1
+hash: sha256:4dcc8e7c0823a2dec1bb0d2f6c6be2ded9351cc39f63cf2b1599e05bb22ac428
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
