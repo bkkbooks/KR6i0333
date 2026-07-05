@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0333_000.yaml, hash: 'sha256:062cf4d21894fe444b1f588d2415544b1ab5eccb23311e6fd96c37ff1699083d'}
-  - {seq: 1, filename: KR6i0333_001.yaml, hash: 'sha256:bac3928872f15b7a1b986f78d164ec95e576c90d406ed752c93c80a2327f2b8c'}
+  - {seq: 1, filename: KR6i0333_001.yaml, hash: 'sha256:4f9413839b8a483eb1bbb03ca5801974903df0a9d47e9de97401b40adc3cf6e5'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0333_001.markers.yaml, hash: 'sha256:5b39a3114fd3df56edd7eaf319a8901f3a5b5140500faa806b26438161d91d30'}
+  - {seq: 0, role: markers, filename: assets/KR6i0333_000.markers.yaml, hash: 'sha256:a7245630b4f6a760b56c2b40748bfef95e59d3a62c983f51220f58cbffac1192'}
+  - {seq: 1, role: markers, filename: assets/KR6i0333_001.markers.yaml, hash: 'sha256:60f8f22a989bcfe8a2e91cf5b4ca2588664381cac172639c4fdf1a4484bd0d84'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +37,4 @@ table_of_contents:
   label: 入楞伽心玄義一卷
   type: juan
   level: 1
-hash: sha256:4dcc8e7c0823a2dec1bb0d2f6c6be2ded9351cc39f63cf2b1599e05bb22ac428
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:d6f84e2e30e1b348dfc53bd9d84b781b202992d473f79b6b49bbfd7b6dd6c308
