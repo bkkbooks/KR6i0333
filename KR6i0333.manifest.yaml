@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0333/v1
 canonical_location: https://kanripo.org/bkk/KR6i0333/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 入楞伽心玄義
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0333_000.yaml, hash: 'sha256:062cf4d21894fe444b1f588d2415544b1ab5eccb23311e6fd96c37ff1699083d'}
-  - {seq: 1, filename: KR6i0333_001.yaml, hash: 'sha256:4f9413839b8a483eb1bbb03ca5801974903df0a9d47e9de97401b40adc3cf6e5'}
+  - {seq: 1, filename: KR6i0333_001.yaml, hash: 'sha256:7448a5e4ae55f9c5ae2c2d2b789b31cb822ea40f58205567bc90a39f142acd15'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0333_000.markers.yaml, hash: 'sha256:a7245630b4f6a760b56c2b40748bfef95e59d3a62c983f51220f58cbffac1192'}
-  - {seq: 1, role: markers, filename: assets/KR6i0333_001.markers.yaml, hash: 'sha256:60f8f22a989bcfe8a2e91cf5b4ca2588664381cac172639c4fdf1a4484bd0d84'}
+  - {seq: 1, role: markers, filename: assets/KR6i0333_001.markers.yaml, hash: 'sha256:1990d32d9fb1a7b67256db64b288d933921f24e639dcc4427313750cfe26288b'}
 table_of_contents:
 - ref:
     seq: 1
@@ -37,4 +37,7 @@ table_of_contents:
   label: 入楞伽心玄義一卷
   type: juan
   level: 1
-hash: sha256:d6f84e2e30e1b348dfc53bd9d84b781b202992d473f79b6b49bbfd7b6dd6c308
+hash: sha256:1c333e626785ec988f1f29339a64f5982be9a036c70cee2df244ec02f2c03b2f
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
